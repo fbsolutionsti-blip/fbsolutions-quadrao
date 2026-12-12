@@ -1,0 +1,1 @@
+ALTER TABLE "cards" ADD COLUMN "client" text DEFAULT '' NOT NULL;
